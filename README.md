@@ -181,8 +181,8 @@ Test Set:        20% (154 samples)
 
 **1. Clone the repository**
 ```bash
-git clone <your-repository-url>
-cd deep_nn_binary
+git clone https://github.com/ishwaryaobilisetti/deep_nn_binaryclassification.git
+cd deep_nn_binaryclassification
 ```
 
 **2. Create a virtual environment (recommended)**
