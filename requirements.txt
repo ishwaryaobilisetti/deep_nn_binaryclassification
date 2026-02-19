@@ -1,0 +1,23 @@
+# Deep Learning Binary Classification Project Dependencies
+
+# Core Deep Learning Framework (CPU-only version)
+tensorflow-cpu==2.20.0
+
+# Data Manipulation and Analysis
+pandas==2.1.4
+numpy==1.26.2
+
+# Machine Learning and Preprocessing
+scikit-learn==1.3.2
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.0
+
+# Jupyter Notebook
+jupyter==1.0.0
+notebook==7.0.6
+ipykernel==6.27.1
+
+# Additional Utilities
+tqdm==4.66.1
